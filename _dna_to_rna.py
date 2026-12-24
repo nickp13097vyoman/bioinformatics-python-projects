@@ -13,17 +13,17 @@ mrna_seq = dna_seq.replace("T", "U")
 # 2. complementary DNA strand: pair A<->T and G<->C
 complementary_dna = ""
 
-for base in dna_seq
-if base == "A":
-  complementary_dna += "T"
-elif base == "T":
-  complementary_dna += "A"
-elif base == "G":
-  complementary_dna += "C":
-elif base == "C":
-  complementary_dna += "G"
-else:
-  complementary_dna += "?"
+for base in dna_seq:
+  if base == "A":
+    complementary_dna += "T"
+  elif base == "T":
+    complementary_dna += "A"
+  elif base == "G":
+    complementary_dna += "C"
+  elif base == "C":
+    complementary_dna += "G"
+  else:
+    complementary_dna += "?"
 
 # display results
 print("\n--- results ---")
