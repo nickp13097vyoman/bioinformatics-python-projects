@@ -35,8 +35,8 @@ else:
       mutation_info = "position " + str(index + 1) + ":" + ref_seq[index] + " -> " + sample_seq[index]
       mutations.append(mutation_info)
 
-if ien(mutations) > 0::
-  print("total point mutations detected:", len(mutatios))
+if ien(mutations) > 0:
+  print("total point mutations detected:", len(mutations))
   for m in mutations:
     print(" -", m)
 else:
